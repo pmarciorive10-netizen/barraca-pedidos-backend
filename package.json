@@ -1,0 +1,1 @@
+{"description":"Tiny orders backend for Barraca do Camarão (Praia de Tourinhos, São Miguel do Gostoso/RN) — in-memory order list for the kitchen panel","license":"UNLICENSED","main":"server.js","name":"barraca-pedidos-backend","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
